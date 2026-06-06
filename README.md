@@ -85,3 +85,4 @@ mysql -h127.0.0.1 -uroot -p123456 travel < sql/mysql/data.sql
 2. 将 places、trip、packingItems、journalEntries、transportTickets、themeRoutes、favoritePlaceIds 一次性反序列化
 3. 列表筛选继续在前端做，写操作调用对应 PATCH/POST/DELETE 接口
 # travelPlanner-api
+# travelPlanner-api
