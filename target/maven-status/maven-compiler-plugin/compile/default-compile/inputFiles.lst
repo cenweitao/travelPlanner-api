@@ -1,0 +1,15 @@
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/TravelPlannerApiApplication.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/controller/TravelApiController.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/BootstrapResponse.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/CreateJournalEntryRequest.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/JournalEntryDto.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/PackingItemDto.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/PlaceDto.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/PlaceStorySectionDto.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/ThemeRouteDto.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/TransportTicketDto.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/TripDayDto.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/TripDto.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/TripStopDto.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/model/UpdatePackingItemRequest.java
+/Users/skymac/Documents/Codex/2026-05-25/ios-app/travelplanner-api/src/main/java/com/travelplanner/api/repository/TravelRepository.java

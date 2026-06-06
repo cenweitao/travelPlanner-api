@@ -1,0 +1,15 @@
+com/travelplanner/api/repository/TravelRepository.class
+com/travelplanner/api/controller/TravelApiController.class
+com/travelplanner/api/model/TripDayDto.class
+com/travelplanner/api/model/ThemeRouteDto.class
+com/travelplanner/api/model/TripDto.class
+com/travelplanner/api/model/UpdatePackingItemRequest.class
+com/travelplanner/api/model/PlaceDto.class
+com/travelplanner/api/model/JournalEntryDto.class
+com/travelplanner/api/TravelPlannerApiApplication.class
+com/travelplanner/api/model/PackingItemDto.class
+com/travelplanner/api/model/TripStopDto.class
+com/travelplanner/api/model/BootstrapResponse.class
+com/travelplanner/api/model/CreateJournalEntryRequest.class
+com/travelplanner/api/model/TransportTicketDto.class
+com/travelplanner/api/model/PlaceStorySectionDto.class
